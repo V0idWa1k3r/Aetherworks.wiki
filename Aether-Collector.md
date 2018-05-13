@@ -1,0 +1,3 @@
+After you've gained yourself some aether shards it is time to move up. Mining aetherium is inefficient and Aetherium ore is rare. The next task for you would be building an Aether Collector. It is a multiblick structure for which you will need:
+
+![](https://lh5.googleusercontent.com/X40EhyAhlPu4LJ2WsDdacpjJWJGTQBEEDrFiFgW1LtiCpe26DKtpu2YJJ4KPUsHYVZ50SgwUFEgLB3tvXYzN=w1366-h623) Archaic Bricks # x12
