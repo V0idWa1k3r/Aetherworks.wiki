@@ -24,7 +24,7 @@ output - an output ItemStack. This is the result of the recipe.
 
 
 
-## mods.aetherworks.MetalFormer.removeRecipesByInput(IItemStack input)
+## mods.aetherworks.MetalFormer.removeRecipesByInput(input)
 
 Removes all recipes with input matching the given parameter from the metal former.
 
