@@ -1,4 +1,4 @@
-Aetherworks now includes[CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support! The following functions are avaiable:
+Aetherworks now includes [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) support! The following functions are avaiable:
 
 # Metal Former
 
