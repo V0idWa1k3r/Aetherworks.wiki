@@ -5,7 +5,6 @@ Aetherworks now includes[CraftTweaker](https://minecraft.curseforge.com/projects
 mods.aetherworks.MetalFormer.addRecipe(input, fluid, output, temperature)
 
 Adds a new recipe for the Metal Former.
-
 input - an input ItemStack. That is the item that is inserted into the metal former.
 
 fluid - the fluid FluidStack. This is the fluid that is consumed during processing.
