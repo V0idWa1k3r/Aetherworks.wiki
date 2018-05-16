@@ -59,6 +59,7 @@ temperatureMax - an integer. This is the maximum required temperature.
 embersPerHit - an integer. This is the amount of embers subtracted from the forge core every time an anvil is hit with a hammer.
 
 difficulty - an integer. This is the difficulty of the recipe. Higher values will make the amount of time given to the player to hit the anvil with the hammer decrease and will increase the rate at which the anvil must be hit.
+
 hitsRequired - an integer. The amount of hits required to finish processing.
 
 temperatureFluctuation(optional, defaults to 0) - a float. The amount of degrees added or subtracted from the forge every time an anvil is hit with the hammer.
